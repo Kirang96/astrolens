@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "astrolens-default",
+    "prod": "astrolens-716ac"
+  },
+  "targets": {},
+  "etags": {}
+}

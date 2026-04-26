@@ -1,0 +1,50 @@
+# .easignore
+node_modules/
+.git/
+*.log
+.env
+.env.local
+.env.development
+.env.production
+coverage/
+__tests__/
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+.nyc_output/
+.next/
+.cache/
+.vscode/
+.DS_Store
+*.tmp
+*.swp
+*.swo
+*~
+# Expo-specific
+.expo/
+.expo-shared/
+# Build artifacts
+dist/
+build/
+bin/
+# IDE files
+*.iml
+*.iws
+*.ipr
+# macOS
+.DS_Store
+.AppleDouble
+.Compressed
+._*
+# Windows
+Thumbs.db
+*.lock
+# Function files (if you want to exclude them from client builds)
+functions/
+# Documentation
+docs/
+# Images (if you have large images not needed for build)
+assets/images/large/
+# Temporary files
+tmp/
